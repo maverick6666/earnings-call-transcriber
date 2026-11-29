@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/maverick6666/earnings-call-transcriber/actions/workflows/ci.yml/badge.svg)](https://github.com/maverick6666/earnings-call-transcriber/actions/workflows/ci.yml)
 
+> 2026년 10월부터 따로 작업해 온 것을 정리해 공개한 저장소라, 커밋 기록은 공개한 시점부터 있습니다.
+
 긴 녹음을 청크로 잘라 받아 적으면 **잘린 자리의 낱말이 사라지거나 틀린다.** 강의 영상 받아쓰기 도구(wspr)를 만들며 겪은 문제다.
 이 저장소는 그 손실을 **직접 재는 평가 틀**을 만들고, 줄이는 방법 여섯 가지를 **실제 모델 3개 · 실제 어닝콜 · 한국어**에서
 같은 틀로 비교했다.
